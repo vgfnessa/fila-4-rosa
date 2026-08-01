@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fila das 4 Rosas</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- PAINEL -->
+    <div class="painel">
+
+        <h1>🌹 Painel da Live</h1>
+
+        <div class="novo">
+            <input
+                type="text"
+                id="novoNome"
+                placeholder="Nome do usuário">
+
+            <button id="btnAdicionar">
+                Adicionar
+            </button>
+
+            <button id="btnLimpar">
+                Limpar Lista
+            </button>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Nome</th>
+                    <th>🌹</th>
+                    <th>+</th>
+                    <th>-</th>
+                    <th>Status</th>
+                    <th>🗑</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="listaAdmin">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- OVERLAY -->
+
+    <div class="overlay">
+
+        <div class="titulo">
+            🌹 FILA DAS 4 ROSAS 🌹
+        </div>
+
+        <div id="filaPublica">
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
